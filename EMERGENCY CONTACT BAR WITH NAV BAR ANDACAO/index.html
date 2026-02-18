@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Emergency Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Emergency<span>Contact</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#form" class="active">Emergency Form</a></li>
+        <li><a href="#info">Medical Info</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="form-section" id="form">
+      <div class="form-container">
+        <h1>Emergency Contact Information</h1>
+        <p class="subtitle">Please fill this out carefully — it may save valuable time in an emergency.</p>
+
+        <form class="emergency-form">
+          
+          <div class="form-group full-width">
+            <label for="fullName">Your Full Name *</label>
+            <input type="text" id="fullName" name="fullName" required placeholder="John Michael Doe">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dob">Date of Birth *</label>
+              <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="form-group">
+              <label for="bloodType">Blood Type</label>
+              <select id="bloodType" name="bloodType">
+                <option value="">-- Select --</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+                <option value="unknown">Don't know</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="allergies">Severe Allergies</label>
+              <input type="text" id="allergies" name="allergies" placeholder="e.g. penicillin, peanuts, bee stings">
+            </div>
+            <div class="form-group">
+              <label for="conditions">Chronic Conditions</label>
+              <input type="text" id="conditions" name="conditions" placeholder="e.g. diabetes, asthma, epilepsy">
+            </div>
+          </div>
+
+          <h3>Primary Emergency Contact</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Name *</label>
+              <input type="text" id="contactName" name="contactName" required placeholder="Jane Doe">
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">Phone Number *</label>
+              <input type="tel" id="contactPhone" name="contactPhone" required placeholder="+1 (555) 123-4567">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactRelation">Relationship *</label>
+            <input type="text" id="contactRelation" name="contactRelation" required placeholder="Spouse / Parent / Sibling">
+          </div>
+
+          <h3>Secondary Emergency Contact (optional)</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="secContactName">Name</label>
+              <input type="text" id="secContactName" name="secContactName" placeholder="Michael Smith">
+            </div>
+            <div class="form-group">
+              <label for="secContactPhone">Phone Number</label>
+              <input type="tel" id="secContactPhone" name="secContactPhone" placeholder="+1 (555) 987-6543">
+            </div>
+          </div>
+
+          <div class="form-group full-width">
+            <button type="submit" class="submit-btn">Save Emergency Information</button>
+          </div>
+
+          <p class="form-note">* Required fields — please keep this information up to date</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
